@@ -10,7 +10,7 @@
   if (!USE_CDN) return;
 
   // jsDelivr 镜像根
-  const CDN_SITE = 'https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt.github.io@main';
+  const CDN_SITE = 'https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt-jekyll-gitbook@main';
 
   // URL 编码：已是编码形式（含 %XX）则不重复编码，避免双重编码
   function safeEncode(s) {

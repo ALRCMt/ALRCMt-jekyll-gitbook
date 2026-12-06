@@ -81,7 +81,7 @@ regenerate:       true
 comments:
   provider: "giscus"
   giscus:
-    repo: "ALRCMt/ALRCMt.github.io"              # 你的 GitHub 仓库名
+    repo: "ALRCMt/ALRCMt-jekyll-gitbook"              # 你的 GitHub 仓库名
     repo_id: "R_kgDOPvgepA"                                  # 可选：从 giscus 配置页获得，如果使用 repo 名可留空
     category_name: "Comments"                    # 你刚才创建的 Discussion 分类名
     category_id: "DIC_kwDOPvgepM4C9O3h"                     # 从 giscus 配置页获得

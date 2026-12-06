@@ -15,7 +15,7 @@ const live2d_path = currentScript && currentScript.src
 // 国内访问比直连 GitHub Pages 快；加载失败自动降级回本地路径。
 // 想完全关闭 CDN 走本地：把 USE_CDN 改为 false
 const USE_CDN = true;
-const live2d_cdn = 'https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt.github.io@main/assets/live2d/';
+const live2d_cdn = 'https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt-jekyll-gitbook@main/assets/live2d/';
 const cdnUrl = (path) => live2d_cdn + path;
 
 // Method to encapsulate asynchronous resource loading

@@ -7,7 +7,7 @@
 
 >  因为我的铸币操作，导致Git文件错误覆盖  
 > 所以本仓库`2ecd03c`号之前的提交为仓库PersonWeb-Ago的提交记录  
-> 如果你想看本仓库之前的提交记录，请看https://github.com/ALRCMt/ALRCMt.github.io/commits/dde1be4f513c2b7ba78d583087a61c4720a2a7f1/
+> 如果你想看本仓库之前的提交记录，请看https://github.com/ALRCMt/ALRCMt-jekyll-gitbook/commits/dde1be4f513c2b7ba78d583087a61c4720a2a7f1/
 
 ### [MtAIO系统介绍及指南](https://ht.tyyz2415.top/jekyll/2025-06-05-About.html)
 
@@ -20,13 +20,13 @@
 <hr />
 
 > <b>本网站的GitHub开源仓库</b>  
-[![GitHub commit activity](https://img.shields.io/github/commit-activity/t/ALRCMt/ALRCMt.github.io?style=for-the-badge&logo=GitHub)](https://github.com/ALRCMt/ALRCMt.github.io)
-[![GitHub](https://img.shields.io/github/license/ALRCMt/ALRCMt.github.io?style=for-the-badge
-)](https://github.com/ALRCMt/ALRCMt.github.io)   
-[![GitHub last commit](https://img.shields.io/github/last-commit/ALRCMt/ALRCMt.github.io?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt.github.io)
-[![GitHub Created At](https://img.shields.io/github/created-at/ALRCMt/ALRCMt.github.io?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt.github.io)
+[![GitHub commit activity](https://img.shields.io/github/commit-activity/t/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge&logo=GitHub)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
+[![GitHub](https://img.shields.io/github/license/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge
+)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)   
+[![GitHub last commit](https://img.shields.io/github/last-commit/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
+[![GitHub Created At](https://img.shields.io/github/created-at/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
 
-<a href="https://github.com/ALRCMt/ALRCMt.github.io" target="_blank"><img src="https://github-readme-stats-bay-xi-61.vercel.app/api/pin?username=ALRCMt&repo=ALRCMt.github.io&theme=react&show_owner=true" alt="WEB Card 看不见图片说明你网络垃圾" ></a>
+<a href="https://github.com/ALRCMt/ALRCMt-jekyll-gitbook" target="_blank"><img src="https://github-readme-stats-bay-xi-61.vercel.app/api/pin?username=ALRCMt&repo=ALRCMt-jekyll-gitbook&theme=react&show_owner=true" alt="WEB Card 看不见图片说明你网络垃圾" ></a>
 
 <hr />
 

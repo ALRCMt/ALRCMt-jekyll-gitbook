@@ -17,8 +17,8 @@ image: /images/ADHDsp.jpg
 
 <b>这里是ALRCMt的个人网站！ :)</b>
 
-<a href="https://github.com/ALRCMt/ALRCMt.github.io" target="_blank">
-  <img src="https://stats.tyyz2415.top/api/pin?username=ALRCMt&repo=ALRCMt.github.io&theme=react&show_owner=true" alt="WEB Card 看不见图片说明你网络垃圾">
+<a href="https://github.com/ALRCMt/ALRCMt-jekyll-gitbook" target="_blank">
+  <img src="https://stats.tyyz2415.top/api/pin?username=ALRCMt&repo=ALRCMt-jekyll-gitbook&theme=react&show_owner=true" alt="WEB Card 看不见图片说明你网络垃圾">
 </a>
 
 <hr />
@@ -41,12 +41,12 @@ image: /images/ADHDsp.jpg
 修改了一些样式、排版  
 加了 **图片预览**、**文件夹目录**、**Giscus 评论** 等功能  
 
-> <b>GitHub仓库: [https://github.com/ALRCMt/ALRCMt.github.io](https://github.com/ALRCMt/ALRCMt.github.io)</b>  
-[![GitHub commit activity](https://img.shields.io/github/commit-activity/t/ALRCMt/ALRCMt.github.io?style=for-the-badge&logo=GitHub)](https://github.com/ALRCMt/ALRCMt.github.io)
-[![GitHub](https://img.shields.io/github/license/ALRCMt/ALRCMt.github.io?style=for-the-badge
-)](https://github.com/ALRCMt/ALRCMt.github.io)   
-[![GitHub last commit](https://img.shields.io/github/last-commit/ALRCMt/ALRCMt.github.io?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt.github.io)
-[![GitHub Created At](https://img.shields.io/github/created-at/ALRCMt/ALRCMt.github.io?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt.github.io)
+> <b>GitHub仓库: [https://github.com/ALRCMt/ALRCMt-jekyll-gitbook](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)</b>  
+[![GitHub commit activity](https://img.shields.io/github/commit-activity/t/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge&logo=GitHub)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
+[![GitHub](https://img.shields.io/github/license/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge
+)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)   
+[![GitHub last commit](https://img.shields.io/github/last-commit/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
+[![GitHub Created At](https://img.shields.io/github/created-at/ALRCMt/ALRCMt-jekyll-gitbook?style=for-the-badge)](https://github.com/ALRCMt/ALRCMt-jekyll-gitbook)
 
 
 
@@ -103,7 +103,7 @@ expanded: true
 直接把 <https://github.com/stevenjoezhang/live2d-widget> 整个项目下载到 `/assets/live2d/` 下面，然后在 `_includes/head.html` 里加载 `autoload.js`
 
 **实现特点：**
-- 模型全部走 **jsDelivr CDN**（`https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt.github.io@main/assets/live2d/`），`autoload.js` 顶部 `USE_CDN` 开关控制，CDN 失败自动降级本地路径（`loadExternalResource` 逐段回退）
+- 模型全部走 **jsDelivr CDN**（`https://cdn.jsdelivr.net/gh/ALRCMt/ALRCMt-jekyll-gitbook@main/assets/live2d/`），`autoload.js` 顶部 `USE_CDN` 开关控制，CDN 失败自动降级本地路径（`loadExternalResource` 逐段回退）
 - **移动端**（宽度 < 768px）自动不加载
 - Cubism 2 渲染器用本地 `live2d.min.js`，Cubism 5 **走 CDN**
 - **延迟加载**：`autoload.js` 加 `defer` 不阻塞页面解析，初始化逻辑推迟到 `window.load` + 浏览器空闲（`requestIdleCallback`，3 秒超时兜底，老浏览器降级 `setTimeout` 1 秒）后才执行，避免首屏与正文抢带宽
