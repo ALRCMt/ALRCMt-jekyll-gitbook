@@ -29,7 +29,10 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    # 注意：不要改回 ubuntu-latest。2026-11 起 ubuntu-latest 指向 26.04，
+    # 其较新的 GCC 无法编译 sass-embedded 1.69.5 依赖的 google-protobuf 3.25.8
+    # （报错 unknown type name 'bool'）。升级依赖前先固定在 24.04。
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
